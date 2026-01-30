@@ -25,6 +25,21 @@ dependencies:
       registry_url: https://components.espressif.com
       type: service
     version: 0.5.3
+  espressif/esp_lcd_gc9a01:
+    component_hash: 
+      e60bc2b5649c7679bd010797a875ae64b2a57cf9cdbd6a2bf7a0ade66913edc0
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.0.4
   espressif/esp_lcd_touch:
     component_hash: 
       3f85a7d95af876f1a6ecca8eb90a81614890d0f03a038390804e5a77e2caf862
@@ -190,7 +205,7 @@ dependencies:
     version: 1.0.2
   espressif/libpng:
     component_hash: 
-      6eb993575e30da281faa37cecda2338ccf6d11dbd12234937758278d1c78b4fd
+      0b469a05847b57f6357577c27bc101b09f22622e12ab09140dbe26f06274c438
     dependencies:
     - name: idf
       require: private
@@ -202,7 +217,7 @@ dependencies:
     source:
       registry_url: https://components.espressif.com
       type: service
-    version: 1.6.52
+    version: 1.6.54
   espressif/zlib:
     component_hash: 
       d901723af51f13fc8e5824f39f32239c847956e8fd951a05266588dc5cfbb9ae
@@ -227,8 +242,9 @@ dependencies:
       type: service
     version: 9.4.0
 direct_dependencies:
+- espressif/esp_lcd_gc9a01
 - espressif/esp_lvgl_adapter
 - idf
-manifest_hash: 89dfbe590d02ec4968066c64e010a6908b0317433218d126d0465d7baef986c3
+manifest_hash: e3850e3f6a340cd844448dcf9ab44e2afc8b1485ab00c61b3879d2cc7a643c16
 target: esp32
 version: 2.0.0
