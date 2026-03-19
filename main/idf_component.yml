@@ -16,3 +16,5 @@ dependencies:
   #   public: true
   espressif/esp_lvgl_adapter: '*'
   espressif/esp_lcd_gc9a01: ^2.0.0
+  espressif/bme280: '*'
+  espressif/i2c_bus: '*'
